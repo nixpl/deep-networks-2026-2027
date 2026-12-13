@@ -12,7 +12,7 @@ Zadania z przedmiotu Deep Learning. Każdy projekt jest w osobnym katalogu i zai
    Zaimplementować sieć ResNet-56 i wytrenować ją na zbiorze CIFAR-10.  
    Artykuł: [Deep Residual Learning for Image Recognition](https://arxiv.org/abs/1512.03385)
 
-3. **GPT-2 na Tiny Shakespeare**  
+3. **[GPT-2 na Tiny Shakespeare](gpt2-tiny-shakespeare/)**  
    Zaimplementować kompletny system GPT-2 (trening oraz inferencję autoregresyjną) w dwóch wariantach warstwy uwagi: własna implementacja multi-head attention oraz wbudowana uwaga z PyTorch. Porównać czas treningu i jakość działania. Zbiór danych: Tiny Shakespeare.  
    Artykuł: [Attention Is All You Need](https://arxiv.org/abs/1706.03762)
 

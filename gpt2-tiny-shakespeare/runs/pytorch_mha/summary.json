@@ -1,0 +1,12 @@
+{
+  "variant": "pytorch",
+  "label": "PyTorch MHA",
+  "best_epoch": 23,
+  "best_test_loss": 1.44985298945986,
+  "best_test_ppl": 4.262487838466432,
+  "best_test_acc": 57.67780172413793,
+  "total_seconds": 153.76414720799858,
+  "avg_epoch_seconds": 6.150565888319943,
+  "avg_tokens_per_sec": 326379.4940666774,
+  "params": 4837888
+}
